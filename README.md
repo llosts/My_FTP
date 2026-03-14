@@ -209,4 +209,3 @@ telnet localhost 2121
 ftp -p localhost 2121
 ```
 
-> **Note:** Passing a real FTP client does not guarantee full RFC 959 compliance. Automated tests may exercise edge cases that FTP clients silently paper over.
